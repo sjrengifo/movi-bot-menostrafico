@@ -1,0 +1,24 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Dependencias y entornos
+node_modules/
+.venv/
+__pycache__/
+
+# Respaldos locales
+legacy/*.tgz
+
+# Material del curso y archivos del asistente (no se publican)
+*.docx
+*.pptx
+CLAUDE.md
+
+# Videos pesados (se publican como adjuntos del release)
+*.mov
+*.MOV
+*.mp4
+
+.DS_Store
