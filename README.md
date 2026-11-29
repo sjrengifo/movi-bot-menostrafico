@@ -95,7 +95,7 @@ La versión del bot hecha en clase está en `legacy/index_fase_clase.js`.
 
 ## Evidencias
 
-🎥 **Video de la demo:** https://youtu.be/8qV2S3xHlDg
+🎥 **Video de la demo:** https://drive.google.com/file/d/1-JkJLFzLawUsMIZk_WirrGbRwQ95IWag/view?usp=sharing
 
 | | |
 |---|---|
