@@ -9,6 +9,8 @@ resuelve, abre automáticamente el ticket en **iTop** con la prioridad que fija 
 
 > El LLM interpreta; el árbol y la matriz deciden; iTop recibe el ticket.
 
+📄 **Documentación completa:** [docs/documentacion.pdf](docs/documentacion.pdf)
+
 ## Arquitectura
 
 ```
